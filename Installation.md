@@ -1,1 +1,30 @@
-Installation
+## Install DSMRealTime
+
+Install DSMRealTime into your Spigot Minecraft Server via the following:
+1. Download the .jar file from either [GitHub Releases](https://github.com/hcshires/DSMRealTime/releases) or [SpigotMC](https://www.spigotmc.org/resources/dsmrealtime.79286/)
+2. Place the .jar into the /plugins folder in the server's files
+3. Reload or restart your server
+
+## Set Up DSMRealTime after reload:
+Please note the setup required before DSMRealTime is ready to use:
+1. Find the DSMRealTime folder that was recently generated in the /plugins folder
+2. Open the config.yml inside
+3. The following config options are available:
+***
+`SyncTime` - set to true or false to enable or disable the sync time feature
+
+`SyncWeather` - set to true or false to enable or disable the sync weather feature
+
+`World` - set to the name of your world file in your server files that will be synced with real world time and weather
+
+`Timezone` - set to the timezone that you want to sync `World` with
+* Acceptable timezone formats: EST, America/Los_Angeles, and GMT-8:00, with the information replaced with your respected timezone
+
+`APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key here](https://github.com/hcshires/DSMRealTime/wiki/Installation/_edit#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
+***
+
+## Generate an OpenWeatherMap API Key to use in DSMRealTime
+
+### Additional Notes:
+* DSMRealTime 1.0.0-beta.1 does NOT come with ready-to-use permission nodes. If your server is public or server security is an issue, please consider waiting to implement DSMRealTime until permission support is released in beta.2
+* DSMRealTime has only been tested for 1.15 and legacy versions (prior to 1.13) are NOT supported. Use caution and proceed at your own risk when using this plugin with versions other than 1.15 (although official 1.13 and 1.14 support will arrive eventually)
