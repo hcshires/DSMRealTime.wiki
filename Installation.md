@@ -20,7 +20,7 @@ Please note the setup required before DSMRealTime is ready to use:
 `Timezone` - set to the timezone that you want to sync `World` with
 * Acceptable timezone formats: EST, America/Los_Angeles, and GMT-8:00, with the information replaced with your respected timezone
 
-`APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key here](https://github.com/hcshires/DSMRealTime/wiki/Installation/_edit#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
+`APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key here](https://github.com/hcshires/DSMRealTime/wiki/Installation/#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
 ***
 
 ## Generate an OpenWeatherMap API Key to use in DSMRealTime
