@@ -10,6 +10,6 @@ DSMRealTime is a Spigot plugin to sync Spigot Minecraft servers with time and we
 Additional information, such as installation and setup, commands, and permissions, are included in pages below.
 
 ## Pages
-* [Installation & Setup](https://github.com/hcshires/DSMRealTime/wiki/Home/Installation)
-* [Commands](https://github.com/hcshires/DSMRealTime/wiki/Home/Commands)
-* [Permissions](https://github.com/hcshires/DSMRealTime/wiki/Home/Permissions)
+* [Installation & Setup](https://github.com/hcshires/DSMRealTime/wiki/Installation)
+* [Commands](https://github.com/hcshires/DSMRealTime/wiki/Commands)
+* [Permissions](https://github.com/hcshires/DSMRealTime/wiki/Permissions)
