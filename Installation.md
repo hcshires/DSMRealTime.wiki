@@ -9,21 +9,33 @@ Install DSMRealTime into your Spigot Minecraft Server via the following:
 Please note the setup required before DSMRealTime is ready to use:
 1. Find the DSMRealTime folder that was recently generated in the /plugins folder
 2. Open the config.yml inside
-3. The following config options are available:
+3. The following config options are available. All MUST be completed in order for DSMRealTime to work:
 ***
+Global Settings
+
 `SyncTime` - set to true or false to enable or disable the sync time feature
 
 `SyncWeather` - set to true or false to enable or disable the sync weather feature
 
 `World` - set to the name of your world file in your server files that will be synced with real world time and weather
+***
+Sync Time Settings
 
 `Timezone` - set to the timezone that you want to sync `World` with
-* Acceptable timezone formats: EST, America/Los_Angeles, and GMT-8:00, with the information replaced with your respected timezone
+* Acceptable timezone formats: EST, America/Los_Angeles, and GMT-8:00, replaced with the information for your respected timezone
+***
+Sync Weather Settings
 
 `APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key here](https://github.com/hcshires/DSMRealTime/wiki/Installation/#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
+
+`Location` - set to the location to pull weather data from and sync to `World`
 ***
+4. Save the config and verify the new version has been transfered to your server files
+5. Enjoy DSMRealTime!
 
 ## Generate an OpenWeatherMap API Key to use in DSMRealTime
+DSMRealTime uses the OpenWeatherMap API to find real-world weather information and sync your server's Minecraft weather to the API data. Note only rain and clear skies are supported in terms of weather variations. In order to provide DSMRealTime free of charge and safely, each user must generate their own API key to use:
+1. Navigate to 
 
 ### Additional Notes:
 * DSMRealTime 1.0.0-beta.1 does NOT come with ready-to-use permission nodes. If your server is public or server security is an issue, please consider waiting to implement DSMRealTime until permission support is released in beta.2
