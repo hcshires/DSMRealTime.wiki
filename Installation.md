@@ -31,11 +31,18 @@ Sync Weather Settings
 `Location` - set to the location to pull weather data from and sync to `World`
 ***
 4. Save the config and verify the new version has been transfered to your server files
-5. Enjoy DSMRealTime!
+5. Reload or restart your server and enjoy DSMRealTime!
 
 ## Generate an OpenWeatherMap API Key to use in DSMRealTime
 DSMRealTime uses the OpenWeatherMap API to find real-world weather information and sync your server's Minecraft weather to the API data. Note only rain and clear skies are supported in terms of weather variations. In order to provide DSMRealTime free of charge and safely, each user must generate their own API key to use:
-1. Navigate to 
+1. Navigate to https://home.openweathermap.org/users/sign_up and create a free account
+2. Click the API keys tab at the top. Here is where you can manage your active keys
+3. On the right side, include a name for your new key, and click generate
+4. Your newly generated key should appear in the list of keys. Copy it
+5. Paste it into the corresponding config file field, remembering to include quotation marks surrounding the key
+6. Save your config!
+
+Note: OpenWeatherMap's free accounts are limited to 60 calls/minute and 1 million/month, however, if it is only used for your DSMRealTime plugin, no issues or account limits should arise. If you need additional keys, the same process can be repeated as many times as needed.
 
 ### Additional Notes:
 * DSMRealTime 1.0.0-beta.1 does NOT come with ready-to-use permission nodes. If your server is public or server security is an issue, please consider waiting to implement DSMRealTime until permission support is released in beta.2
