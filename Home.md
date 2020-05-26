@@ -6,6 +6,7 @@ DSMRealTime is a Spigot plugin to sync Spigot Minecraft servers with time and we
 * Enable/disable each feature of the plugin as desired via commands
 * Each feature is customizable via a config.yml
 * DSMRealTime is lightweight and easy to set up
+* DSMRealTime has a fixed update interval of 1 minute in order to abide by API call limits.
 
 Additional information, such as installation and setup, commands, and permissions, are included in pages below.
 
