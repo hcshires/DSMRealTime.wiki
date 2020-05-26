@@ -26,7 +26,7 @@ Sync Time Settings
 ***
 Sync Weather Settings
 
-`APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key here](https://github.com/hcshires/DSMRealTime/wiki/Installation/#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
+`APIKey` - set to the API key to use for grabbing weather data. Please view [how to generate an API key](https://github.com/hcshires/DSMRealTime/wiki/Installation/#generate-an-openweathermap-api-key-to-use-in-dsmrealtime)
 
 `Location` - set to the location to pull weather data from and sync to `World`
 ***
