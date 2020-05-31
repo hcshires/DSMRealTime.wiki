@@ -44,6 +44,7 @@ DSMRealTime uses the OpenWeatherMap API to find real-world weather information a
 
 Note: OpenWeatherMap's free accounts are limited to 60 calls/minute and 1 million/month, however, if it is only used for your DSMRealTime plugin, no issues or account limits should arise. If you need additional keys, the same process can be repeated as many times as needed.
 
-### Additional Notes:
-* DSMRealTime 1.0.0-beta.1 does NOT come with ready-to-use permission nodes. If your server is public or server security is an issue, please consider waiting to implement DSMRealTime until permission support is released in beta.2
-* DSMRealTime has only been tested for 1.15 and legacy versions (prior to 1.13) are NOT supported. Use caution and proceed at your own risk when using this plugin with versions other than 1.15 (although official 1.13 and 1.14 support will arrive eventually)
+## Enable users to access DSMRealTime commands with permissions
+Please find information about permission nodes [here](https://github.com/hcshires/DSMRealTime/wiki/Permissions)
+
+Note: Permission nodes are only available for versions beta.2 and up
