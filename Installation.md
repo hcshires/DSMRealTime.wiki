@@ -18,6 +18,9 @@ Global Settings
 `SyncWeather` - set to true or false to enable or disable the sync weather feature
 
 `World` - set to the name of your world file in your server files that will be synced with real world time and weather
+
+`Debug` - set to true for various console messages when time and weather sync are executed. Note: Java Exceptions and fatal plugin errors will still be logged regardless of the debug value
+
 ***
 Sync Time Settings
 
