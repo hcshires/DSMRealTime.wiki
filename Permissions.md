@@ -8,4 +8,4 @@ The following permission nodes are available to control access to DSMRealTime co
 
 `dsmrealtime.syncweather` - Allow or deny given players to use the /syncweather command, which controls the weather feature
 
-That's it! Both nodes are compatible with all permission manager plugins, but if for some reason you experience issues when implementing DSMRealTime nodes, please [report it](https://github.com/hcshires/DSMRealTime/issues/new/choose)
+That's it! All nodes are compatible with all permission manager plugins, but if for some reason you experience issues when implementing DSMRealTime nodes, please [report it](https://github.com/hcshires/DSMRealTime/issues/new/choose)
