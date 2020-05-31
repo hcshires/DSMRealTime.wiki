@@ -1,5 +1,11 @@
-# Permissions are coming soon!
+# DSMRealTime Permissions
 
-Currently, as of DSMRealTime v1.0.0-beta.1, permissions are not available, but hang tight!
+The following permission nodes are available to control access to DSMRealTime commands:
 
-Permission nodes are in the works, along with 1.13-1.14 support, debug mode (control how many messages get sent to the console), and much more.
+**Note: Permissions are only available for versions 1.0.0-beta.2 and later**
+
+`dsmrealtime.synctime` - Allow or deny given players to use the /synctime command, which controls the time feature
+
+`dsmrealtime.syncweather` - Allow or deny given players to use the /syncweather command, which controls the weather feature
+
+That's it! Both nodes are compatible with all permission manager plugins, but if for some reason you experience issues when implementing DSMRealTime nodes, please [report it](https://github.com/hcshires/DSMRealTime/issues/new/choose)
